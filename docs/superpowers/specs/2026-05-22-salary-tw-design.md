@@ -96,6 +96,7 @@ The first version should behave like a searchable public dataset.
 - Job title
 - Job level
 - Location
+- Currency
 - Employment type
 - Remote policy
 - Years at company range
@@ -174,7 +175,7 @@ This avoids introducing company-centric or job-centric modeling in v1.
 - `annual_stock`
 - `other_cash_bonus`
 - `annual_total_comp`
-- `currency`
+- `currency` required
 - `salary_months` nullable
 
 #### Workload and Conditions
@@ -374,6 +375,7 @@ The first version should validate these categories strictly:
 
 - Required strings must be non-empty after normalization
 - Numeric compensation fields must be non-negative
+- `currency` must be one of the supported currency codes
 - Subjective metrics must be integers from `1` to `5`
 - Work hours must be positive and realistic
 - Enumerated fields like `employment_type`, `remote_policy`, and `overtime_frequency` must be restricted to allowed values
@@ -383,6 +385,7 @@ The first version should validate these categories strictly:
 - The share form should work well on mobile
 - Submission should feel short and structured, not essay-like
 - Autocomplete should help but never block free-form input
+- Currency should be an explicit user-selectable field in the form, with `TWD` as the default
 - Public values are displayed as submitted, without rounding or masking in v1
 - Error messages should be user-readable and should not leak internal details
 
@@ -401,6 +404,6 @@ Possible future directions:
 
 ## Open Implementation Notes
 
-- TWD should be the default currency in the UI, but the model should support other currencies
+- Supported currencies should start with a small controlled list, with `TWD` as the default in the UI
 - The first version should stay focused on browse plus submit, not expand into editorial content
 - If traffic grows, suggestion APIs are the first likely candidate for moving from main-table distinct queries to lightweight dictionary tables
