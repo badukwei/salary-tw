@@ -4,7 +4,7 @@
 
 - [x] Design spec written: `docs/superpowers/specs/2026-05-22-salary-tw-design.md`
 - [x] Currency field added to spec
-- [x] Initial repository created
+- [x] Git repository initialized
 
 ## V1 Foundation Plan
 
@@ -21,12 +21,10 @@ Plan file: `docs/superpowers/plans/2026-05-22-salary-tw-v1.md`
 
 ## Process Rule
 
-- This V1 plan is the project foundation plan, not the template for every future feature.
-- After foundation work starts, new features should usually get their own smaller:
-  - spec in `docs/superpowers/specs/`
-  - plan in `docs/superpowers/plans/`
-- `PROGRESS.md` should stay high-signal and only track status, not full implementation detail.
+- This V1 plan is the project foundation plan.
+- Future features should usually get their own smaller spec and plan.
+- This file should stay concise and track high-level progress only.
 
 ## Next Recommended Step
 
-- [ ] Start Task 1 from `2026-05-22-salary-tw-v1.md`
+- [ ] Start Task 1 from `docs/superpowers/plans/2026-05-22-salary-tw-v1.md`
