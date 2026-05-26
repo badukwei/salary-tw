@@ -8,15 +8,15 @@
 
 ## Project Roadmap
 
-- [ ] Step 1: Project scaffold
+- [x] Step 1: Project scaffold
 - [x] Task 1: initialize `backend/` with NestJS-aligned scaffold
 - [x] Task 2: initialize `frontend/` with Vite React TS-aligned scaffold
 - [x] Task 3: set up root `pnpm` workspace for `frontend/` and `backend/`
 - [x] Task 4: install baseline frontend and backend dependencies to match the `spots-list` skeleton
 - [x] Task 5: add env examples and local dev defaults
 - [x] Task 6: align repo structure and startup flow with the `spots-list` reference workflow
-- [ ] Task 7: verify both apps boot successfully
-- Note: type-level verification passed, but full local port binding and some tool temp-output paths are blocked by the current sandbox (`EPERM`), so runtime boot verification remains incomplete in this environment.
+- [x] Task 7: verify both apps boot successfully
+- Note: manual local verification completed on 2026-05-26. Backend started on `127.0.0.1:3001` and returned expected `404` on `/`; frontend started on Vite dev server. Vite reported a Node version warning (`20.18.3`, recommended `20.19+`), but the dev server still booted.
 
 - [ ] Step 2: Backend data model and DB foundation
 - [ ] Task 1: define `salary_entries` schema
@@ -100,4 +100,4 @@ Plan file: `docs/superpowers/plans/2026-05-22-salary-tw-v1.md`
 
 ## Next Recommended Step
 
-- [ ] Decide whether to accept Step 1 as complete despite sandbox-limited boot verification, or revisit Task 7 in a less restricted environment
+- [ ] Discuss Step 2: Backend data model and DB foundation
