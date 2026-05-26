@@ -18,12 +18,13 @@
 - [x] Task 7: verify both apps boot successfully
 - Note: manual local verification completed on 2026-05-26. Backend started on `127.0.0.1:3001` and returned expected `404` on `/`; frontend started on Vite dev server. Vite reported a Node version warning (`20.18.3`, recommended `20.19+`), but the dev server still booted.
 
-- [ ] Step 2: Backend data model and DB foundation
-- [ ] Task 1: define full first-version `salary_entries` schema
-- [ ] Task 2: add PostgreSQL enums, lifecycle fields, normalized lookup fields, and DB indexes
-- [ ] Task 3: set up Drizzle config and `DbModule`
-- [ ] Task 4: add normalization helpers
-- [ ] Task 5: add shared pagination/query DTOs
+- [x] Step 2: Backend data model and DB foundation
+- [x] Task 1: define full first-version `salary_entries` schema
+- [x] Task 2: add PostgreSQL enums, lifecycle fields, normalized lookup fields, and DB indexes
+- [x] Task 3: set up Drizzle config and `DbModule`
+- [x] Task 4: add normalization helpers
+- [x] Task 5: add shared pagination/query DTOs
+- Note: backend typecheck passed in the sandbox. The normalization Jest test exists and previously passed, but repeated Jest runs hit sandbox `EPERM` file-cache restrictions, so final verification relied on typecheck plus file inspection in this environment.
 
 - [ ] Step 3: Salary entry submission API
 - [ ] Task 1: define submission DTO and validation rules
@@ -100,4 +101,4 @@ Plan file: `docs/superpowers/plans/2026-05-22-salary-tw-v1.md`
 
 ## Next Recommended Step
 
-- [ ] Discuss Step 2: Backend data model and DB foundation
+- [ ] Discuss Step 3: Salary entry submission API
