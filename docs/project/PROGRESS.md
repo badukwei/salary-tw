@@ -93,10 +93,12 @@ Plan file: `docs/superpowers/plans/2026-05-22-salary-tw-v1.md`
 
 - This file should stay concise and track high-level progress only.
 - Every new step must start by reviewing this file first.
+- Every new step must explicitly invoke the relevant `Superpowers` skill first.
 - Each step in this file must be discussed before any implementation starts.
 - After discussing a step, update this file if the step scope, tasks, or status changed.
 - A step in this file is a workflow checkpoint, not implicit permission to execute code immediately.
 - Each step should get its own discussion, spec, and plan before implementation.
+- Each completed step must go through AI review before the next step starts.
 - Future features should usually get their own smaller spec and plan.
 
 ## Next Recommended Step
