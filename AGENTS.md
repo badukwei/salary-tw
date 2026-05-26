@@ -32,6 +32,14 @@ The engineering style, folder boundaries, and workflow should stay similar where
   1. design spec
   2. implementation plan
   3. implementation
+- `docs/project/PROGRESS.md` is the source of truth for high-level project steps
+- Each step in `docs/project/PROGRESS.md` is a discussion unit
+- Never start implementing a progress step directly just because a larger project-level plan exists
+- For each progress step:
+  1. discuss that step independently
+  2. write a step-specific spec
+  3. write a step-specific plan
+  4. implement only after approval
 - Specs live in `docs/superpowers/specs/`
 - Plans live in `docs/superpowers/plans/`
 - High-level project status lives in `docs/project/PROGRESS.md`
@@ -45,3 +53,4 @@ The engineering style, folder boundaries, and workflow should stay similar where
 
 - The V1 foundation plan is a project bootstrap plan, not the expected size for every later feature.
 - After the foundation is in place, future features should usually get smaller feature-specific specs and plans.
+- Do not treat a project-level foundation plan as permission to skip step-level brainstorming.

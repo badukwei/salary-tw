@@ -24,6 +24,8 @@ Plan file: `docs/superpowers/plans/2026-05-22-salary-tw-v1.md`
 - This V1 plan is the project foundation plan.
 - Future features should usually get their own smaller spec and plan.
 - This file should stay concise and track high-level progress only.
+- Each step in this file must be discussed before any implementation starts.
+- A step in this file is a workflow checkpoint, not implicit permission to execute code immediately.
 
 ## Next Recommended Step
 
