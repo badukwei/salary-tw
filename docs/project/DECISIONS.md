@@ -9,13 +9,17 @@ Rule:
 - Each step in `docs/project/PROGRESS.md` must be discussed independently before implementation.
 - A progress step is not the same thing as a task inside a large implementation plan.
 - Do not jump from "next step" directly into code execution.
+- Each new step must begin by re-reading `docs/project/PROGRESS.md`.
+- After the step discussion, update `docs/project/PROGRESS.md` before moving into spec/plan or implementation.
 
 Required sequence for each progress step:
 
-1. Discuss the step and clarify scope
-2. Write a step-specific spec
-3. Write a step-specific plan
-4. Implement after approval
+1. Review the step and current task list in `docs/project/PROGRESS.md`
+2. Discuss the step and clarify scope
+3. Update `docs/project/PROGRESS.md` if the step needs adjustment
+4. Write a step-specific spec
+5. Write a step-specific plan
+6. Implement after approval
 
 Why this rule exists:
 

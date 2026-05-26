@@ -34,12 +34,15 @@ The engineering style, folder boundaries, and workflow should stay similar where
   3. implementation
 - `docs/project/PROGRESS.md` is the source of truth for high-level project steps
 - Each step in `docs/project/PROGRESS.md` is a discussion unit
+- Each new step must start by reading the current `docs/project/PROGRESS.md`
 - Never start implementing a progress step directly just because a larger project-level plan exists
 - For each progress step:
-  1. discuss that step independently
-  2. write a step-specific spec
-  3. write a step-specific plan
-  4. implement only after approval
+  1. review the step and its task list in `docs/project/PROGRESS.md`
+  2. discuss that step independently and clarify implementation details
+  3. update `docs/project/PROGRESS.md` if the step scope or task list changes
+  4. write a step-specific spec
+  5. write a step-specific plan
+  6. implement only after approval
 - Specs live in `docs/superpowers/specs/`
 - Plans live in `docs/superpowers/plans/`
 - High-level project status lives in `docs/project/PROGRESS.md`
