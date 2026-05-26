@@ -19,8 +19,8 @@
 - Note: manual local verification completed on 2026-05-26. Backend started on `127.0.0.1:3001` and returned expected `404` on `/`; frontend started on Vite dev server. Vite reported a Node version warning (`20.18.3`, recommended `20.19+`), but the dev server still booted.
 
 - [ ] Step 2: Backend data model and DB foundation
-- [ ] Task 1: define `salary_entries` schema
-- [ ] Task 2: add enums and DB indexes
+- [ ] Task 1: define full first-version `salary_entries` schema
+- [ ] Task 2: add PostgreSQL enums, lifecycle fields, normalized lookup fields, and DB indexes
 - [ ] Task 3: set up Drizzle config and `DbModule`
 - [ ] Task 4: add normalization helpers
 - [ ] Task 5: add shared pagination/query DTOs
