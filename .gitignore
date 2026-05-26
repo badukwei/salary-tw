@@ -1,0 +1,29 @@
+# Workspace
+node_modules/
+.cache/
+.worktrees/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+
+# Drizzle
+drizzle/
+
+# Logs
+*.log
+
+# Test coverage
+coverage/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
