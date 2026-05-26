@@ -9,15 +9,74 @@
 ## Project Roadmap
 
 - [ ] Step 1: Project scaffold
+- [ ] Task 1: initialize `backend/` with NestJS
+- [ ] Task 2: initialize `frontend/` with Vite React TS
+- [ ] Task 3: set shared tooling and dependency baseline
+- [ ] Task 4: add env examples and local dev defaults
+- [ ] Task 5: align repo structure with the reference workflow
+
 - [ ] Step 2: Backend data model and DB foundation
+- [ ] Task 1: define `salary_entries` schema
+- [ ] Task 2: add enums and DB indexes
+- [ ] Task 3: set up Drizzle config and `DbModule`
+- [ ] Task 4: add normalization helpers
+- [ ] Task 5: add shared pagination/query DTOs
+
 - [ ] Step 3: Salary entry submission API
+- [ ] Task 1: define submission DTO and validation rules
+- [ ] Task 2: implement create service flow
+- [ ] Task 3: expose POST submission endpoint
+- [ ] Task 4: add service/controller tests
+- [ ] Task 5: verify persistence against schema constraints
+
 - [ ] Step 4: Salary share form UI
+- [ ] Task 1: define frontend form schema and types
+- [ ] Task 2: build form layout and field groups
+- [ ] Task 3: wire required and optional fields
+- [ ] Task 4: add client-side validation and messages
+- [ ] Task 5: handle submit success and error states
+
 - [ ] Step 5: Browse list and filters
+- [ ] Task 1: build browse page shell
+- [ ] Task 2: define salary entry card summary fields
+- [ ] Task 3: build filter panel
+- [ ] Task 4: connect list query API integration
+- [ ] Task 5: add pagination and query-state handling
+
 - [ ] Step 6: Summary stats
+- [ ] Task 1: define summary metrics contract
+- [ ] Task 2: implement backend summary query
+- [ ] Task 3: expose summary stats endpoint
+- [ ] Task 4: build summary stats component
+- [ ] Task 5: render stats on browse page
+
 - [ ] Step 7: Autocomplete suggestions
+- [ ] Task 1: define suggestion API contract
+- [ ] Task 2: implement company/title/job-level/location suggestion queries
+- [ ] Task 3: cap suggestion results
+- [ ] Task 4: build frontend autocomplete inputs
+- [ ] Task 5: wire autocomplete into form and filters
+
 - [ ] Step 8: Anti-abuse and Turnstile
+- [ ] Task 1: add `helmet` and strict CORS
+- [ ] Task 2: add route-aware throttling
+- [ ] Task 3: add Turnstile verification
+- [ ] Task 4: enforce query and pagination limits
+- [ ] Task 5: verify submission abuse protections
+
 - [ ] Step 9: Entry detail page
+- [ ] Task 1: expose single-entry read endpoint
+- [ ] Task 2: add frontend detail query hook
+- [ ] Task 3: build detail page UI
+- [ ] Task 4: link browse cards to detail route
+- [ ] Task 5: verify detail page field coverage
+
 - [ ] Step 10: End-to-end QA and docs
+- [ ] Task 1: run local frontend and backend integration checks
+- [ ] Task 2: add root README and dev setup docs
+- [ ] Task 3: run backend tests and e2e checks
+- [ ] Task 4: run frontend tests and production build
+- [ ] Task 5: clean up progress and docs status
 
 ## Foundation Reference
 
