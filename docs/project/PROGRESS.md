@@ -33,6 +33,7 @@
 - [ ] Task 3: expose POST submission endpoint with sanitized success/error responses
 - [ ] Task 4: add service/controller tests
 - [ ] Task 5: verify persistence behavior against schema constraints
+- Note: Step 3 Task 1 discussion settled on matching strict DTO and DB constraints. Current limits include non-blank bounded strings, one-decimal bounded experience/hour/month values, non-negative bounded money fields, optional 1-5 rating fields, and safe timestamp ordering. Supabase schema push was completed manually on 2026-05-27 after adding these constraints.
 
 - [ ] Step 4: Salary share form UI
 - [ ] Task 1: define frontend form schema and types
