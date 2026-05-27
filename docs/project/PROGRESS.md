@@ -24,14 +24,15 @@
 - [x] Task 3: set up Drizzle config and `DbModule`
 - [x] Task 4: add normalization helpers
 - [x] Task 5: add shared pagination/query DTOs
-- Note: backend typecheck passed in the sandbox. The normalization Jest test exists and previously passed, but repeated Jest runs hit sandbox `EPERM` file-cache restrictions, so final verification relied on typecheck plus file inspection in this environment.
+- [x] Task 6: push schema to Supabase and verify tables/enums/indexes exist
+- Note: backend typecheck passed in the sandbox. Supabase verification completed manually on 2026-05-27, including successful schema deployment and successful insert/read validation against `salary_entries`.
 
 - [ ] Step 3: Salary entry submission API
-- [ ] Task 1: define submission DTO and validation rules
-- [ ] Task 2: implement create service flow
-- [ ] Task 3: expose POST submission endpoint
+- [ ] Task 1: define full first-version submission DTO and validation rules
+- [ ] Task 2: implement create service flow with normalization and `null` handling for optional fields
+- [ ] Task 3: expose POST submission endpoint with sanitized success/error responses
 - [ ] Task 4: add service/controller tests
-- [ ] Task 5: verify persistence against schema constraints
+- [ ] Task 5: verify persistence behavior against schema constraints
 
 - [ ] Step 4: Salary share form UI
 - [ ] Task 1: define frontend form schema and types
@@ -65,8 +66,8 @@
 - [ ] Task 1: add `helmet` and strict CORS
 - [ ] Task 2: add route-aware throttling
 - [ ] Task 3: add Turnstile verification
-- [ ] Task 4: enforce query and pagination limits
-- [ ] Task 5: verify submission abuse protections
+- [ ] Task 4: enforce query, pagination, and body-size limits
+- [ ] Task 5: verify submission-path abuse protections and safe error behavior
 
 - [ ] Step 9: Entry detail page
 - [ ] Task 1: expose single-entry read endpoint
