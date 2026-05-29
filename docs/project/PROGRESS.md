@@ -35,6 +35,7 @@
 - [ ] Task 5: verify persistence behavior against schema constraints
 - Note: Step 3 Task 1 discussion settled on matching strict DTO and DB constraints. Current limits include non-blank bounded strings, one-decimal bounded experience/hour/month values, non-negative bounded money fields, optional 1-5 rating fields, and safe timestamp ordering. Supabase schema push was completed manually on 2026-05-27 after adding these constraints.
 - Note: Step 3 Task 2 discussion settled on service-level normalization for both searchable required strings and optional display strings. Missing optional fields are inserted as explicit `null`; persistence failures return a generic server error; public responses exclude `normalized_*` lookup fields.
+- Note: Step 3 Task 3 discussion settled on a thin `POST /salary-entries` controller that delegates validated DTOs to `SalaryEntriesService`, with feature wiring through `SalaryEntriesModule` imported by `AppModule`.
 
 - [ ] Step 4: Salary share form UI
 - [ ] Task 1: define frontend form schema and types
