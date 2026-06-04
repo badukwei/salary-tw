@@ -28,14 +28,15 @@
 - Note: backend typecheck passed in the sandbox. Supabase verification completed manually on 2026-05-27, including successful schema deployment and successful insert/read validation against `salary_entries`.
 
 - [ ] Step 3: Salary entry submission API
-- [ ] Task 1: define full first-version submission DTO and validation rules
-- [ ] Task 2: implement create service flow with normalization and `null` handling for optional fields
-- [ ] Task 3: expose POST submission endpoint with sanitized success/error responses
-- [ ] Task 4: add service/controller tests
-- [ ] Task 5: verify persistence behavior against schema constraints
+- [x] Task 1: define full first-version submission DTO and validation rules
+- [x] Task 2: implement create service flow with normalization and `null` handling for optional fields
+- [x] Task 3: expose POST submission endpoint with sanitized success/error responses
+- [x] Task 4: add service/controller tests
+- [x] Task 5: verify persistence behavior against schema constraints
 - Note: Step 3 Task 1 discussion settled on matching strict DTO and DB constraints. Current limits include non-blank bounded strings, one-decimal bounded experience/hour/month values, non-negative bounded money fields, optional 1-5 rating fields, and safe timestamp ordering. Supabase schema push was completed manually on 2026-05-27 after adding these constraints.
 - Note: Step 3 Task 2 discussion settled on service-level normalization for both searchable required strings and optional display strings. Missing optional fields are inserted as explicit `null`; persistence failures return a generic server error; public responses exclude `normalized_*` lookup fields.
 - Note: Step 3 Task 3 discussion settled on a thin `POST /salary-entries` controller that delegates validated DTOs to `SalaryEntriesService`, with feature wiring through `SalaryEntriesModule` imported by `AppModule`.
+- Note: Step 3 local verification passed on 2026-06-04: DTO, normalization, service, and controller focused Jest suites passed; backend typecheck passed; Step 3 touched files passed Prettier. Supabase persistence smoke test passed manually on 2026-06-04 using `pnpm run verify:salary-entry-persistence` from `backend/`: valid insert returned an id, normalized/display values persisted, blank company name was rejected, too-precise years-at-company was rejected, out-of-range stress level was rejected, and the transaction rolled back without keeping verification rows.
 
 - [ ] Step 4: Salary share form UI
 - [ ] Task 1: define frontend form schema and types
